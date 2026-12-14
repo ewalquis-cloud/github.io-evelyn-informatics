@@ -8,9 +8,13 @@ font: "Times New Roman", serif;
 padding: 50px;
 }
 
+.work-card {
+  background-color: white;
+  padding: 20px;
+  margin: 15px;
+
 .work-card img {
   width: 300px;
   padding: 20px;
   height: auto;
-  margin: 10px;
 }
